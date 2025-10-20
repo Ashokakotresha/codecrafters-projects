@@ -6,6 +6,11 @@
 *.lo
 *.o
 *.obj
+*.class
+*.exe
+*.o
+*.out
+*.pyc
 
 # Precompiled Headers
 *.gch
